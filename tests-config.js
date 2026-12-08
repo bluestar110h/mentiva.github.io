@@ -38,7 +38,7 @@ const TESTS_CONFIG = {
         {
             title: "۱۶ عاملی کتل",
             subtitle: "تحلیل ۱۶ بُعد شخصیت",
-            url: "",
+            url: "https://cattel.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="32" r="22" fill="#7C6BE3"/>
@@ -65,7 +65,7 @@ const TESTS_CONFIG = {
         {
             title: "مزاج‌شناسی",
             subtitle: "۴ خلط و مزاج",
-            url: "",
+            url: "https://mazaj.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="32" r="22" fill="#7C6BE3"/>
@@ -103,7 +103,7 @@ const TESTS_CONFIG = {
         {
             title: "الگوهای کهن‌بولن",
             subtitle: "سبک‌های دلبستگی پایه",
-            url: "",
+            url: "https://echolife110.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="32" r="22" fill="#7C6BE3"/>
@@ -230,7 +230,7 @@ const TESTS_CONFIG = {
         {
             title: "MMPI",
             subtitle: "بازآزمایی بالینی",
-            url: "",
+            url: "https://mmpi.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="10" y="12" width="44" height="40" rx="4" fill="#E55A6E"/>
