@@ -27,7 +27,7 @@ const TESTS_CONFIG = {
         {
             title: "MMPI",
             subtitle: "شناخت ساختار شخصیت",
-            url: "",
+            url: "https://mmpi.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="10" y="12" width="44" height="40" rx="4" fill="#7C6BE3"/>
