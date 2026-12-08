@@ -117,7 +117,7 @@ const TESTS_CONFIG = {
         {
             title: "شخصیت هگزاکو",
             subtitle: "۶ بُعد شخصیت",
-            url: "",
+            url: "https://hexaco.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M32 10l19 11v22L32 54 13 43V21z" fill="#7C6BE3"/>
