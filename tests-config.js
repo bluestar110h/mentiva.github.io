@@ -79,7 +79,7 @@ const TESTS_CONFIG = {
         {
             title: "MBTI",
             subtitle: "۱۶ تیپ شخصیتی",
-            url: "",
+            url: "mbti.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="10" y="14" width="44" height="36" rx="6" fill="#7C6BE3"/>
