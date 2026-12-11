@@ -209,7 +209,7 @@ const TESTS_CONFIG = {
         {
             title: "وسواس OCI-R",
             subtitle: "۱۸ پرسش",
-            url: "",
+            url: "https://milon.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M32 54s-18-11-18-24c0-7 5-12 11-12 3 0 6 2 7 4 1-2 4-4 7-4 6 0 11 5 11 12 0 13-18 24-18 24z" fill="#E55A6E"/>
