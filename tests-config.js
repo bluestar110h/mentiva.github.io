@@ -390,7 +390,7 @@ const TESTS_CONFIG = {
         {
             title: "استعداد کلیفتون",
             subtitle: "CliftonStrengths",
-            url: "",
+            url: "clifotn.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M32 12l5 12 13 1-10 9 3 13-11-7-11 7 3-13-10-9 13-1z" fill="#E0A23A"/>
