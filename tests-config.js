@@ -197,7 +197,7 @@ const TESTS_CONFIG = {
         {
             title: "کیفیت خواب PSQI",
             subtitle: "۱۹ پرسش",
-            url: "",
+            url: "https://psqi-oci.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M44 38c-8 0-14-6-14-14 0-3 1-5 2-7-7 1-12 7-12 15 0 8 7 15 15 15 6 0 11-3 13-8-1 0-3 0-4-1z" fill="#E55A6E"/>
@@ -209,7 +209,7 @@ const TESTS_CONFIG = {
         {
             title: "وسواس OCI-R",
             subtitle: "۱۸ پرسش",
-            url: "https://milon.zite.so",
+            url: "https://psqi-oci.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M32 54s-18-11-18-24c0-7 5-12 11-12 3 0 6 2 7 4 1-2 4-4 7-4 6 0 11 5 11 12 0 13-18 24-18 24z" fill="#E55A6E"/>
@@ -220,7 +220,7 @@ const TESTS_CONFIG = {
         {
             title: "میلون ۳",
             subtitle: "MCMI-III",
-            url: "",
+            url: "https://milon.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M32 54s-18-11-18-24c0-7 5-12 11-12 3 0 6 2 7 4 1-2 4-4 7-4 6 0 11 5 11 12 0 13-18 24-18 24z" fill="#E55A6E"/>
