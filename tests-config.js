@@ -400,7 +400,7 @@ const TESTS_CONFIG = {
         {
             title: "رغبت‌سنج شغلی هالند",
             subtitle: "RIASEC — ۶ تیپ شغلی",
-            url: "",
+            url: "اhttps://eq-dutch.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="32" r="22" fill="#E0A23A"/>
@@ -451,7 +451,7 @@ const TESTS_CONFIG = {
         {
             title: "هوش هیجانی",
             subtitle: "MSCEIT — مایر-سالووی",
-            url: "",
+            url: "https://eq-dutch.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="32" r="22" fill="#E0A23A"/>
