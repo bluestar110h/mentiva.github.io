@@ -420,7 +420,7 @@ const TESTS_CONFIG = {
         {
             title: "تیپ شخصیتی DiSC",
             subtitle: "سبک رفتاری",
-            url: "",
+            url: "https://disk.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <rect x="12" y="12" width="18" height="18" rx="3" fill="#E0A23A"/>
