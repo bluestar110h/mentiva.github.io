@@ -377,7 +377,7 @@ const TESTS_CONFIG = {
         {
             title: "هوش هیجانی بار-آن",
             subtitle: "EQ-i — مدل بار-آن",
-            url: "",
+            url: "https://baron-gardner.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="32" r="22" fill="#E0A23A"/>
@@ -432,7 +432,7 @@ const TESTS_CONFIG = {
         {
             title: "هوش گاردنر",
             subtitle: "هوش‌های چندگانه",
-            url: "",
+            url: "https://baron-gardner.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="32" r="22" fill="#E0A23A"/>
