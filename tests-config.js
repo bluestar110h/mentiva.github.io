@@ -364,6 +364,16 @@ const TESTS_CONFIG = {
                 <path d="M26 30l4-2 4 2-1 5-3 2-3-2z" fill="#fff"/>
                 <path d="M32 22v-3M32 42v-3M22 32h-3M42 32h3" stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
             </svg>`
+        },
+        {
+            title: "سازگاری ازدواج",
+            subtitle: "فرم الف-ب دکتر سینگ",
+            url: "https://love110.zite.so",
+            image: "",
+            svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 40s-10-6-10-14c0-4 3-7 7-7 2 0 4 1 5 3M42 40s10-6 10-14c0-4-3-7-7-7-2 0-4 1-5 3" fill="#D6477E"/>
+                <path d="M22 40c0 5 4 9 10 9s10-4 10-9" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            </svg>`
         }
     ],
 
