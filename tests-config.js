@@ -263,7 +263,7 @@ const TESTS_CONFIG = {
         {
             title: "سبک دلبستگی بزرگسال",
             subtitle: "AAS — روابط بالغ",
-            url: "",
+            url: "https://love110.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="22" cy="24" r="5" fill="#D6477E"/>
@@ -275,9 +275,9 @@ const TESTS_CONFIG = {
             </svg>`
         },
         {
-            title: "سبک دلبستگی نوجوان",
-            subtitle: "AAI — الگوهای کهن",
-            url: "",
+            title: "انتظار از ازدواج",
+            subtitle: "مؤلفه های پیش از ازدواج",
+            url: "https://love110.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="22" cy="22" r="6" fill="#D6477E"/>
@@ -290,7 +290,7 @@ const TESTS_CONFIG = {
         {
             title: "مثلث عشق استرنبرگ",
             subtitle: "۳ مؤلفه عشق",
-            url: "",
+            url: "https://love110.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M32 12l22 38H10z" fill="#D6477E"/>
@@ -306,7 +306,7 @@ const TESTS_CONFIG = {
         {
             title: "رضایت جنسی",
             subtitle: "سنجش رضایت زوجین",
-            url: "",
+            url: "https://love110.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M32 50s-16-10-16-22c0-6 4-10 9-10 3 0 5 2 7 4 2-2 4-4 7-4 5 0 9 4 9 10 0 12-16 22-16 22z" fill="#D6477E"/>
@@ -316,8 +316,8 @@ const TESTS_CONFIG = {
         },
         {
             title: "سازگاری زناشویی",
-            subtitle: "DAS — اسپانیر",
-            url: "",
+            subtitle: "RDAS — اسپانیر",
+            url: "https://love110.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M22 40s-10-6-10-14c0-4 3-7 7-7 2 0 4 1 5 3M42 40s10-6 10-14c0-4-3-7-7-7-2 0-4 1-5 3" fill="#D6477E"/>
@@ -338,7 +338,7 @@ const TESTS_CONFIG = {
         {
             title: "پنج زبان عشق",
             subtitle: "چپمن — ۵ زبان",
-            url: "",
+            url: "https://love110.zite.so",
             image: "",
             svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="32" cy="32" r="22" fill="#D6477E"/>
