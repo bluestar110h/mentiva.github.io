@@ -350,6 +350,20 @@ const TESTS_CONFIG = {
                     <rect x="28" y="40" width="14" height="6" rx="2"/>
                 </g>
             </svg>`
+       },
+
+        /* ---------- ردیف سوم ---------- */
+
+        {
+            title: "رضایت زناشویی",
+            subtitle: "سنجش آزمون انریچ",
+            url: "https://love110.zite.so",
+            image: "",
+            svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 50s-16-10-16-22c0-6 4-10 9-10 3 0 5 2 7 4 2-2 4-4 7-4 5 0 9 4 9 10 0 12-16 22-16 22z" fill="#D6477E"/>
+                <path d="M26 30l4-2 4 2-1 5-3 2-3-2z" fill="#fff"/>
+                <path d="M32 22v-3M32 42v-3M22 32h-3M42 32h3" stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+            </svg>`
         }
     ],
 
